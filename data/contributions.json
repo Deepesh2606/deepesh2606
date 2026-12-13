@@ -1,10 +1,10 @@
 {
   "username": "Deepesh2606",
-  "updated_at": "2026-12-12T15:00:24.051770+00:00",
+  "updated_at": "2026-12-13T13:45:32.047831+00:00",
   "public_repos": 7,
-  "total": 124,
-  "active_days": 24,
-  "current_streak": 2,
+  "total": 126,
+  "active_days": 25,
+  "current_streak": 3,
   "best_streak": 8,
   "busiest_day": {
     "date": "2026-11-11",
@@ -70,45 +70,10 @@
     {
       "ym": "2026-12",
       "label": "DEC",
-      "count": 4
+      "count": 6
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1927,6 +1892,11 @@
     {
       "date": "2026-12-12",
       "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 2,
       "level": 1
     }
   ]
